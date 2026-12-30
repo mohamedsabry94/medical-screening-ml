@@ -1,0 +1,8 @@
+data/*
+!data/README.md
+figs/
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+*.docx
+*.pdf
